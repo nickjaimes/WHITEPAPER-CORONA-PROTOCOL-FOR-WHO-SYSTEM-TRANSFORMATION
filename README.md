@@ -835,3 +835,9 @@ Website: transform.who.int/corona-protocol
 Contact: coronatransformation@who.int
 
 This whitepaper represents a living document that will be updated quarterly based on stakeholder feedback and technological advancements. Version 2.0 will be released in June 2024 with detailed implementation protocols for pilot countries.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `CORONA PROTOCOL: THE CATALYST FOR A GLOBAL HEALTH REVOLUTION`
